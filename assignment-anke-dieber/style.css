@@ -1,0 +1,38 @@
+html, body {
+  margin: 0px;
+}
+
+body {
+  text-align: center;
+  font-family: monospace;
+  background: #fefefe;
+}
+
+h1 {
+  margin-top: 0px;
+}
+
+p {
+  font-size: 18px;
+  margin: 15px
+}
+img{
+  width: 100%;
+}
+
+.wrapper {
+/*  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);*/
+  width: 45%;
+  margin: auto;
+}
+
+iframe{
+  width: 100%;
+}
+
+.pic-caption{
+  font-size: 10px;
+}
